@@ -1,0 +1,20 @@
+=== IRIS SPECIES CLASSIFICATION SUMMARY ===
+Dataset Shape: (150, 5)
+Class Distribution:
+species
+setosa        50
+versicolor    50
+virginica     50
+
+--- Model Comparison ---
+                    Model  CV Mean Accuracy (%)  CV Std (%)  Test Accuracy (%)
+      Logistic Regression                 97.35        3.50              94.44
+K-Nearest Neighbors (k=5)                 98.26        3.48              91.67
+     Gaussian Naive Bayes                 96.48        3.27              91.67
+         Nearest Centroid                 86.88        5.44              83.33
+
+Best Model: Logistic Regression (94.44% Test Accuracy)
+Confusion Matrix:
+[[12  0  0]
+ [ 0 11  1]
+ [ 0  1 11]]
